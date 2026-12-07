@@ -115,5 +115,19 @@
     "file": "murad-and-summer-fridays-holiday-skincare-gift-guide.html",
     "date": "2026-12-01",
     "archetype": "best_products"
+  },
+  {
+    "keyword": "best gift sets for women under $40",
+    "title": "How to Choose the Best Gift Sets for Women Under $40",
+    "description": "Learn how to choose the best gift sets for women under $40: key criteria, features, common mistakes and a decision table to match gifts to her tastes.",
+    "file": "best-gift-sets-for-women-under-40.html",
+    "date": "2026-12-07",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.64,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.4
   }
 ]
