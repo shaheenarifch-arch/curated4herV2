@@ -514,3 +514,15 @@ body{background:var(--paper)}
 .moved-wrap{background:var(--paper);padding:8px 0 24px}
 .moved-wrap .gsr h2,.moved-wrap .mx h2,.moved-wrap .gsx-sec h2,.moved-wrap .gsc h2{font-family:var(--serif);font-weight:500;color:var(--cocoa)}
 .moved-wrap .gsr-cta{background:var(--cocoa)}
+
+/* v17b · one carousel per department + guides carousel */
+.anchor{display:block;position:relative;top:calc(-1 * (var(--hdr,120px) + 60px));visibility:hidden;height:0}
+.pcard .price{margin:0 0 8px;font:600 14px/1.2 var(--sans);color:var(--cocoa)}
+.offers{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.guides .prow .gcard{flex:0 0 clamp(240px,24vw,300px)}
+.guides .gcard{background:#fff;border-radius:var(--r)}
+.guides .gcard .pc-img{aspect-ratio:3/2}
+.guides .gcard .pc-img img{width:100%;height:100%;object-fit:cover}
+.guides .gcard h4 a{text-decoration:none;color:inherit}
+.guides .gcard h4{font:500 18px/1.25 var(--serif);margin:4px 0 10px}
+#journal .band-help{text-align:center;margin-top:16px}
