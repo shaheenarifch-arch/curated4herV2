@@ -143,5 +143,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.55
+  },
+  {
+    "keyword": "is a lace front wig easy to install",
+    "title": "Is a Lace Front Wig Easy to Install? Beginner Guide",
+    "description": "Is a lace front wig easy to install? Learn what makes installation simple or tricky, how glueless styles compare, and how to decide before you buy.",
+    "file": "is-a-lace-front-wig-easy-to-install.html",
+    "date": "2026-12-12",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.6,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.39
   }
 ]
