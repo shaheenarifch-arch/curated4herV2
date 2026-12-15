@@ -157,5 +157,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.39
+  },
+  {
+    "keyword": "how to care for hair bundles at home",
+    "title": "How to Care for Bundles at Home: Simple Steps",
+    "description": "Learn how to care for hair bundles at home with simple steps for washing, detangling, drying and storing, plus common mistakes and troubleshooting tips.",
+    "file": "how-to-care-for-hair-bundles-at-home.html",
+    "date": "2026-12-15",
+    "archetype": "how_to",
+    "archetype_confidence": 0.67,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.24
   }
 ]
