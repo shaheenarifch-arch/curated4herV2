@@ -171,5 +171,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.24
+  },
+  {
+    "keyword": "lightweight glueless wig for everyday wear",
+    "title": "Lightweight Glueless Wig for Everyday Wear Compared",
+    "description": "Compare lightweight glueless wigs for everyday wear across lace size, texture, cap details and styling time, with scenarios to help you decide.",
+    "file": "lightweight-glueless-wig-for-everyday-wear.html",
+    "date": "2026-12-16",
+    "archetype": "comparison",
+    "archetype_confidence": 0.57,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.25
   }
 ]
