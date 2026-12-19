@@ -185,5 +185,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.25
+  },
+  {
+    "keyword": "best skincare gift sets for her",
+    "title": "Best Skincare Gift Sets for Her: 4 Options Compared",
+    "description": "Looking for the best skincare gift sets for her? Compare four set types by routine, travel, concern and build-your-own, plus buying checks and tips.",
+    "file": "best-skincare-gift-sets-for-her.html",
+    "date": "2026-12-19",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
