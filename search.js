@@ -49,7 +49,7 @@
     } else {
       box.innerHTML = hits.map(function (p) {
         return '<a class="q-item" role="option" href="' + esc(p.h) + '" target="_blank" rel="sponsored nofollow noopener">' +
-          '<img src="' + esc(p.i) + '" alt="" loading="lazy"><span><b>' + esc(p.t) + '</b><small>' + esc(p.d) + '</small></span><i>Shop ↗</i></a>';
+          '<img src="' + esc(p.i) + '" alt="' + esc(p.t) + '" loading="lazy"><span><b>' + esc(p.t) + '</b><small>' + esc(p.d) + '</small></span><i>Shop ↗</i></a>';
       }).join("") + '<p class="q-foot">Opens the store’s site in a new tab — check live price and sizes there. <a href="about#disclosure">How we earn</a></p>';
     }
     box.hidden = false;
