@@ -39,3 +39,4 @@ nav.toc{border-top:1px solid var(--line);border-bottom:1px solid var(--line);mar
 @media(min-width:1181px){.in .nav{background:#fff8f6;color:var(--ink);border-radius:26px;padding:1px 24px}}
 .grid>*,.hero-card,.disclosure+.disclosure{margin:0}.health-note~.disclosure,.sheet aside+.disclosure,.sheet div+.disclosure{margin-top:22px}
 .sheet p[style*="font-size"]{font-size:1rem!important;color:inherit!important}.sheet [style*="#fdf2f8"]{background:var(--blush)!important}.sheet [style*="solid #eee"]{border:0!important;background:var(--blush)}.sheet blockquote{margin:0 0 18px}
+.fold .satin{filter:brightness(1.12) contrast(.84)}
