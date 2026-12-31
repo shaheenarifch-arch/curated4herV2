@@ -16,6 +16,9 @@
   function ask() { if (!busy) { busy = true; requestAnimationFrame(draw); } }
   if (!calm) { addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); draw(); }
 
+  /* A product whose shop has deleted its photo is left out instead of showing an empty card. */
+  D.addEventListener('error', function (e) { var c = e.target.closest && e.target.tagName === 'IMG' && e.target.closest('.it'); if (c) c.hidden = true; }, true);
+
   /* Shelves */
   function rail(b) { return $('.shelf:not([hidden]) .rail', b); }
   function arrows(b) { var r = rail(b); $('.pv', b).disabled = r.scrollLeft < 4; $('.nx', b).disabled = r.scrollLeft > r.scrollWidth - r.clientWidth - 4; }
