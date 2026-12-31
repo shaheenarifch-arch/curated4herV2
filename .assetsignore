@@ -5,3 +5,4 @@
 .assetsignore
 wrangler.jsonc
 node_modules
+scripts
